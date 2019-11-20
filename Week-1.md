@@ -20,4 +20,7 @@ Na deze presentatie ben ik eigenlijk de hele dag aan de slag gegaan met het zoek
 
 Ik loop er vooral tegen aan dat ik alle landen op de wereldkaart een fill wil geven die gelinkt is aan de meestvoorkomende categorie in dit land. Dit is mogelijk, maar ik wil alles zo functioneel mogelijk houden en niet nu al terugvallen en kiezen voor een niet functionele oplossing.
 
-Ik heb gekeken naar mogelijke libraries en handigheden die mij zouden kunnen helpen, zoals bijv. Leaflet en Mapbox. Helaas heb ik uiteindelijk geen duidelijk antwoord gekregen op mijn vraag en ben ik nog steeds op zoek naar de juiste aanpak
+Ik heb gekeken naar mogelijke libraries en handigheden die mij zouden kunnen helpen, zoals bijv. Leaflet en Mapbox. Helaas heb ik uiteindelijk geen duidelijk antwoord gekregen op mijn vraag en ben ik nog steeds op zoek naar de juiste aanpak. Ik heb er met Laurens kort over gesproken, en het is geen ramp als ik uiteindelijk toch iets van hardcoding toepas om het concept te kunnen realiseren.
+
+## Woensdag 20 november
+Op woensdag ben ik verder gegaan met het zoeken naar een gepaste oplossing voor het eerder benoemde probleem. Om even wat anders te doen, heb ik een zoom mogelijkheid aan de kaart toegevoegd.
