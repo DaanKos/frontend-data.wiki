@@ -1,6 +1,6 @@
 # Concept
 
-![Conceptvoorbeeld](https://i.imgur.com/Gkgmqew.png)
+![Conceptvoorbeeld UPDATEN](https://i.imgur.com/Gkgmqew.png)
 
 ## Mijn huidige concept
 Een wereldkaart waar per land met kleur (en tekst) staat aangeven welk van de hoofdcategorieën het meest voorkomt.
@@ -15,7 +15,4 @@ In principe is mijn doelgroep voornamelijk de website bezoeker, omdat het  nodig
 Eigenlijk is mijn doelgroep dus heel breed, ik denk dat iedereen die de website bezoekt wel interesse heeft.
 
 ## Gebruikte data
-* Landen
-* Lat en long van ieder land dat items in de collectie heeft
-* Aantal objecten onder iedere categorie, per land
-* Categorie labels
+* UPDATEN
