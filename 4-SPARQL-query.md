@@ -102,4 +102,4 @@ Hier geef ik aan hoe het gegroepeerd en geordend moet worden, en geef ik een lim
 
 ***
 
-De data die ik ophaal met deze query moet nog opgeschoond worden, hoe ik dat doe kun je lezen bij de [data ophalen en verwerken](https://github.com/DaanKos/functional-programming/wiki/Data-ophalen-en-verwerken) pagina.
+De data die ik ophaal met deze query moet nog opgeschoond worden, hoe ik dat doe kun je lezen bij de [data ophalen en verwerken](https://github.com/DaanKos/frontend-data/wiki/3-Data-ophalen-en-verwerken) pagina.
