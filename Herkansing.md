@@ -7,3 +7,9 @@ Ik moest herkansen omdat ik niet bij het eerste beoordelingsmoment aanwezig kon 
 ## Logboek
 
 Naast af en toe wat kleine aanpassingen, ben ik na het afronden van het laatste project van Information Design, weer in de code van frontend-data gedoken. Ik vond het schakelen van data inladen vanuit (meerdere) externe bronnen direct weer een grote uitdaging. Ik ben voornamelijk vastgelopen op async issues, waarbij ik functies uit wil voeren met data die ik nog niet heb. Wat niet hielp, was dat ik vaak in de console log de data wel kan zien, maar de functie de data nog niet beschikbaar had. Ik heb zeker 2 dagen vastgezeten op een async issue voordat ik doorhad waar het mis ging.
+
+Over het algemeen heb ik mijn tijd voor de herkansing gespendeerd aan het afronden van mijn interactieve visualisatie. Ik was tijdens de oorspronkelijke weken van dit vak niet veel verder gekomen dan wat [ik uiteindelijk had staan](https://fervent-bartik-34cd02.netlify.com/) bij [functional programming](https://github.com/DaanKos/functional-programming), en nu na mijn verloren uren te hebben ingehaald staat er voor frontend data een [resultaat](https://sharp-cray-04d003.netlify.com/) waar ik best trots op ben. Ik had voor de tech-track begon niet gedacht dat ik in een redelijk korte tijd zo veel nieuwe, nuttige dingen zou leren.
+
+Het heeft geholpen om veel naar voorbeelden te kijken en deze regel voor regel uit te pluizen. Wat gebeurd er nu precies? En wat is het verschil met mijn niet werkende code en de wel werkende code van het voorbeeld?
+
+Ik heb het gevoel dat ik veel geleerd heb op ieder moment dat ik vast kwam te zitten. Het helpt vaak ook om het even aan iemand te vragen, aangezien ik dan vrijwel altijd kort daarna zelf op het antwoord kom. 🦆
