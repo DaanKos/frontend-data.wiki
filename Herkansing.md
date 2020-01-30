@@ -13,9 +13,9 @@ Over het algemeen heb ik mijn tijd voor de herkansing gespendeerd aan het afrond
 De grootste wijzigingen kwamen neer op:
 * Het gebruiken van een nieuwe wereldkaart, waar ik de data van het NMVW mee kan geven als properties zodat ik kan registreren op welk land iemand klikt en wat de data van dit land inhoud.
 * Het toevoegen van een legenda
+* Het aanpassen van de fill kleur van landen op basis van data
 * Het toevoegen van interactie
 * Het werken met een enter update exit pattern
-* Het aanpassen van de styling
 
 Ik had voor de tech-track begon niet gedacht dat ik in een redelijk korte tijd **zo veel** nieuwe, nuttige dingen zou leren.
 
