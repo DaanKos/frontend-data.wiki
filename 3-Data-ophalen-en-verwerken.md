@@ -246,7 +246,11 @@ export default function(results) {
                 countryLat: currentItem.countryLat,
                 countryLong: currentItem.countryLong,
                 categoryWithMostObjects: currentItem.mainCategory,
-                objectCountTotal: currentItem.objectCountTotal,
+                categoryWithMostObjectsObjectCount: currentItem.objectCountTotal,
+                categories: [{
+                    categoryName: currentItem.mainCategory,
+                    categoryObjCount: currentItem.objectCountTotal
+                }]
             }
 
             // Push the new item to the newItems array
@@ -257,12 +261,18 @@ export default function(results) {
             foundItem.categoryWithMostObjects = currentItem.mainCategory
             foundItem.categoryWithMostObjectsObjectCount = currentItem.objectCountTotal
 
-            // Also add the currentItem's mainCategory to the object with it's objectCountTotal
-            foundItem[currentItem.mainCategory] = currentItem.objectCountTotal
+            // Also add the currentItem's mainCategory to the categories array as an object, containing it's name and objectCountTotal
+            foundItem.categories.push({
+                categoryName: currentItem.mainCategory,
+                categoryObjCount: currentItem.objectCountTotal
+            })
         } else {
             // If the country does exist in the new item array, check if it's mainCategory objectCountTotal is bigger than the one of the country in the array
-            // Is it smaller? Add the currentItem's mainCategory to the object with it's objectCountTotal
-            foundItem[currentItem.mainCategory] = currentItem.objectCountTotal
+            // Is it smaller? Add the currentItem's mainCategory to the categories array as an object, containing it's name and objectCountTotal
+            foundItem.categories.push({
+                categoryName: currentItem.mainCategory,
+                categoryObjCount: currentItem.objectCountTotal
+            })
         }
 
         // Return newItems array
