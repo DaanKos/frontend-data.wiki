@@ -15,4 +15,4 @@ In principe is mijn doelgroep voornamelijk de website bezoeker, omdat het nodig 
 Eigenlijk is mijn doelgroep dus heel breed, ik denk dat iedereen die de website bezoekt wel interesse kan hebben.
 
 ## Gebruikte data
-Om meer te weten te komen over de data die ik in dit concept gebruik, kijk dan op de [SPARQL query](https://github.com/DaanKos/frontend-data/wiki/4-SPARQL-query) en 
+Om meer te weten te komen over de data die ik in dit concept gebruik, kijk dan op de [SPARQL query](https://github.com/DaanKos/frontend-data/wiki/4-SPARQL-query) en [data ophalen en verwerken](https://github.com/DaanKos/frontend-data/wiki/3-Data-ophalen-en-verwerken) pagina's.
