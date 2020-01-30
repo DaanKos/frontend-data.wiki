@@ -1,6 +1,6 @@
 # Concept
 
-![Conceptvoorbeeld](https://i.imgur.com/lFLY70v.png)
+![Conceptvoorbeeld](https://i.imgur.com/1Lqg2jV.png)
 
 ## Mijn huidige concept
 Een wereldkaart waar per land met kleur staat aangeven welk van de hoofdcategorieën het meest voorkomt.
