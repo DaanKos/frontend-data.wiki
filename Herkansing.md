@@ -10,7 +10,13 @@ Naast af en toe wat kleine aanpassingen, ben ik na het afronden van het laatste 
 
 Eigenlijk had ik al veel keuzes gemaakt tijdens het functional programming vak. Zo stonden de keuzes voor het concept en de functionaliteit eigenlijk al vrijwel vast voordat ik met frontend data begon.
 
-Over het algemeen heb ik mijn tijd voor de herkansing gespendeerd aan het afronden van mijn interactieve visualisatie. Ik was tijdens de oorspronkelijke weken van dit vak niet veel verder gekomen dan wat [ik uiteindelijk had staan](https://fervent-bartik-34cd02.netlify.com/) bij [functional programming](https://github.com/DaanKos/functional-programming), en nu na mijn verloren uren te hebben ingehaald staat er voor frontend data een [resultaat](https://sharp-cray-04d003.netlify.com/) waar ik best trots op ben.
+Over het algemeen heb ik mijn tijd voor de herkansing gespendeerd aan het afronden van mijn interactieve visualisatie. Ik was tijdens de oorspronkelijke weken van dit vak niet veel verder gekomen dan wat [ik uiteindelijk had staan](https://fervent-bartik-34cd02.netlify.com/) bij [functional programming](https://github.com/DaanKos/functional-programming).
+
+![Conceptvoorbeeld functional-programming](https://i.imgur.com/2CSWH5G.png)
+
+Nu, na mijn verloren uren te hebben ingehaald, staat er voor frontend data een [resultaat](https://sharp-cray-04d003.netlify.com/) waar ik best trots op ben.
+
+![Conceptvoorbeeld frontend-data](https://i.imgur.com/1Lqg2jV.png)
 
 De grootste wijzigingen kwamen neer op:
 * Het gebruiken van een nieuwe wereldkaart, waar ik de data van het NMVW mee kan geven als properties zodat ik kan registreren op welk land iemand klikt en wat de data van dit land inhoud.
