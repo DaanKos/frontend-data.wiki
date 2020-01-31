@@ -23,6 +23,7 @@ De grootste wijzigingen kwamen neer op:
 * Het toevoegen van een legenda
 * Het aanpassen van de fill kleur van landen op basis van data
 * Het toevoegen van interactie
+* Het toevoegen van een detailpagina sectie
 * Het werken met een enter update exit pattern
 * Het bijhouden van de readme + wiki
 
