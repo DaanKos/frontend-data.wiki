@@ -11,12 +11,14 @@ De **DATA** elementen, zijn elementen in de vorm van data. In d3 is dit vaak in 
 ## 1ste keer aanroepen
 
 We geven deze **DATA** mee:
-Appel, Peer, Citroen
+1. Appel
+2. Peer
+3. Citroen 
 
 ### Enter
-In de enter fase krijgen we de **DATA**
-Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen
-Omdat er nog geen **DOM** elementen zijn, maken we die aan
+* In de enter fase krijgen we de **DATA**, dit zijn 3 objecten.
+* Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen.
+* Omdat er nog geen **DOM** elementen zijn, maken we die aan.
 
 **DOM:**
 ```
@@ -28,9 +30,37 @@ Tussen **sterretjes** = dit is nieuw in de DOM
 ```
 
 ### Update
-Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
+* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
 
 ### Exit
-Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
+* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
+
+_1ste keer aanroepen - voltooid!_
+
+## 2de keer aanroepen
+
+We geven deze **DATA** mee:
+1. Meloen
+2. Druif 
+
+### Enter
+* In de enter fase krijgen we de **DATA**, dit zijn 3 objecten.
+* Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen.
+* Omdat er nog geen **DOM** elementen zijn, maken we die aan.
+
+**DOM:**
+```
+**<p>Appel</p>**
+**<p>Peer</p>**
+**<p>Citroen</p>**
+
+Tussen **sterretjes** = dit is nieuw in de DOM
+```
+
+### Update
+* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
+
+### Exit
+* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
 
 _1ste keer aanroepen - voltooid!_
