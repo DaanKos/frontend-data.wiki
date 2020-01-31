@@ -26,3 +26,11 @@ Omdat er nog geen **DOM** elementen zijn, maken we die aan
 
 Tussen **sterretjes** = dit is nieuw in de DOM
 ```
+
+### Update
+Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
+
+### Exit
+Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
+
+_1ste keer aanroepen - voltooid!_
