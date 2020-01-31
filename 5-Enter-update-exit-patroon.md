@@ -193,3 +193,7 @@ DOM:
 _3de keer aanroepen - voltooid!_
 
 ***
+
+Dit is een erg simpel voorbeeld van de werking van het patroon, maar het geeft wel een beeld van hoe het in essentie werkt.
+
+Je kunt zien hoe ik dit patroon in mijn applicatie gebruik op 
