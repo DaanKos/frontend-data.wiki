@@ -52,6 +52,8 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 <p>Citroen</p>
 ```
 
+***
+
 RESULTAAT DOM:
 ```
 <p>Appel</p>
@@ -60,6 +62,8 @@ RESULTAAT DOM:
 ```
 
 _1ste keer aanroepen - voltooid!_
+
+***
 
 ## 2de keer aanroepen
 
@@ -105,6 +109,8 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 Tussen --minnetjes-- -> dit wordt uit de dom verwijderd
 ```
 
+***
+
 RESULTAAT DOM:
 ```
 <p>Meloen</p>
@@ -112,3 +118,7 @@ RESULTAAT DOM:
 ```
 
 _2ste keer aanroepen - voltooid!_
+
+***
+
+
