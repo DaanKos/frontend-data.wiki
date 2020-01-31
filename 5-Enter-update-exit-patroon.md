@@ -43,7 +43,7 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 ```
 
 ### Exit
-* Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er hoeft niets te worden verwijderd
+* Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er is geen selectie van **DOM** elementen die overbodig zijn
 
 **DOM:**
 ```
@@ -97,8 +97,8 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 ```
 
 ### Exit
-* Er zijn meer **DOM** elementen dan het aantal waardes in onze **DATA**
-* De overbodige **DOM** elementen worden verwijderd
+* Er zijn meer **DOM** elementen dan het aantal waardes in onze **DATA**, dus er is een selectie **DOM** elementen die overbodig zijn
+* De overbodige **DOM** elementen, verwijderen we
 
 **DOM:**
 ```
@@ -122,3 +122,65 @@ _2ste keer aanroepen - voltooid!_
 ***
 
 
+## 3de keer aanroepen
+
+We geven deze **DATA** mee:
+1. Meloen
+2. Druif
+3. Banaan
+4. Kers
+
+### Enter
+* In de enter fase krijgen we de **DATA**, dit zijn 4 waardes.
+* Er zijn minder **DOM** elementen dan **DATA** waardes
+* Er worden extra **DOM** elementen aangemaakt totdat het er net zoveel zijn als het aantal **DATA** waardes
+
+**DOM:**
+```
+<p>Meloen</p>
+<p>Druif</p>
+*<p></p>*
+*<p></p>*
+
+Tussen *sterretjes* -> dit is nieuw in de DOM
+```
+
+### Update
+* Er bestaan nu 4 **DOM** elementen, en de textContent van de eerste 2 komt ook nog eens overeen met de **DATA** waardes
+* De laatste 2 zijn nog leeg, en we hebben nog niet alle **DATA** waardes verwerkt
+* We vullen de textContent van de ```<p>``` tags met de waardes die we van de **DATA** hebben gehad
+
+**DOM:**
+```
+<p>Meloen</p>
+<p>Druif</p>
+<p>*Banaan*</p>
+<p>*Kers*</p>
+
+Tussen *sterretjes* -> dit is nieuw in de DOM
+```
+
+### Exit
+* Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er is geen selectie van **DOM** elementen die overbodig zijn
+
+**DOM:**
+```
+<p>Meloen</p>
+<p>Druif</p>
+<p>Banaan</p>
+<p>Kers</p>
+```
+
+***
+
+RESULTAAT DOM:
+```
+<p>Meloen</p>
+<p>Druif</p>
+<p>Banaan</p>
+<p>Kers</p>
+```
+
+_3de keer aanroepen - voltooid!_
+
+***
