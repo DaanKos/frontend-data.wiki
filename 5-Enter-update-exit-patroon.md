@@ -20,8 +20,9 @@ We geven deze **DATA** mee:
 * Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen.
 * Omdat er nog geen **DOM** elementen zijn, maken we die aan.
 
-**DOM:**
 ```
+DOM:
+
 *<p></p>*
 *<p></p>*
 *<p></p>*
@@ -33,8 +34,10 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 * Er bestaan nu 3 **DOM** elementen, maar de **DATA** is nog niet terug te zien.
 * We vullen de textContent van de ```<p>``` tags met de waardes die we van de **DATA** hebben gehad
 
-**DOM:**
+
 ```
+DOM:
+
 <p>*Appel*</p>
 <p>*Peer*</p>
 <p>*Citroen*</p>
@@ -45,8 +48,9 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 ### Exit
 * Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er is geen selectie van **DOM** elementen die overbodig zijn
 
-**DOM:**
 ```
+DOM:
+
 <p>Appel</p>
 <p>Peer</p>
 <p>Citroen</p>
@@ -54,7 +58,7 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 
 ***
 
-RESULTAAT DOM:
+**RESULTAAT DOM:**
 ```
 <p>Appel</p>
 <p>Peer</p>
@@ -75,8 +79,9 @@ We geven deze **DATA** mee:
 * In de enter fase krijgen we de **DATA**, dit zijn 2 waardes.
 * Er zijn al meer **DOM** elementen dan **DATA** elementen, dus we hoeven geen nieuwe **DOM** elementen aan te maken
 
-**DOM:**
 ```
+DOM:
+
 <p>Appel</p>
 <p>Peer</p>
 <p>Citroen</p>
@@ -100,8 +105,9 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 * Er zijn meer **DOM** elementen dan het aantal waardes in onze **DATA**, dus er is een selectie **DOM** elementen die overbodig zijn
 * De overbodige **DOM** elementen, verwijderen we
 
-**DOM:**
 ```
+DOM:
+
 <p>Meloen</p>
 <p>Druif</p>
 --<p>Citroen</p>--
@@ -111,7 +117,7 @@ Tussen --minnetjes-- -> dit wordt uit de dom verwijderd
 
 ***
 
-RESULTAAT DOM:
+**RESULTAAT DOM:**
 ```
 <p>Meloen</p>
 <p>Druif</p>
@@ -135,8 +141,9 @@ We geven deze **DATA** mee:
 * Er zijn minder **DOM** elementen dan **DATA** waardes
 * Er worden extra **DOM** elementen aangemaakt totdat het er net zoveel zijn als het aantal **DATA** waardes
 
-**DOM:**
 ```
+DOM:
+
 <p>Meloen</p>
 <p>Druif</p>
 *<p></p>*
@@ -150,8 +157,9 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 * De laatste 2 zijn nog leeg, en we hebben nog niet alle **DATA** waardes verwerkt
 * We vullen de textContent van de ```<p>``` tags met de waardes die we van de **DATA** hebben gehad
 
-**DOM:**
 ```
+DOM:
+
 <p>Meloen</p>
 <p>Druif</p>
 <p>*Banaan*</p>
@@ -163,8 +171,9 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 ### Exit
 * Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er is geen selectie van **DOM** elementen die overbodig zijn
 
-**DOM:**
 ```
+DOM:
+
 <p>Meloen</p>
 <p>Druif</p>
 <p>Banaan</p>
@@ -173,7 +182,7 @@ Tussen *sterretjes* -> dit is nieuw in de DOM
 
 ***
 
-RESULTAAT DOM:
+**RESULTAAT DOM:**
 ```
 <p>Meloen</p>
 <p>Druif</p>
