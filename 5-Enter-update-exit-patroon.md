@@ -18,11 +18,11 @@ In de enter fase krijgen we de **DATA**
 Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen
 Omdat er nog geen **DOM** elementen zijn, maken we die aan
 
-In dit geval zijn dat:
+**DOM:**
 ```
 **<p>Appel</p>**
 **<p>Peer</p>**
 **<p>Citroen</p>**
 
-**BOLD** => Nieuw
+Tussen **sterretjes** = dit is nieuw in de DOM
 ```
