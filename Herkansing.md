@@ -20,6 +20,8 @@ De grootste wijzigingen kwamen neer op:
 * Het werken met een enter update exit pattern
 * Het bijhouden van de readme + wiki
 
+Tijdens het werken voor de herkansing heb ik voornamelijk veel gebruik gemaakt van StackOverflow als ik tegen een onverwachts probleem aanliep. Als ik iets wilde gaan gebruiken wat ik nog niet goed kende, greep ik naar tutorials en de documentatie van d3. Vooral de [videotutorials](https://www.youtube.com/user/currankelleher/videos) en [code voorbeelden](https://github.com/curran/d3-in-motion) van Curran Kelleher zijn erg verhelderend geweest.
+
 Ik had voor de tech-track begon niet gedacht dat ik in een redelijk korte tijd **zo veel** nieuwe, nuttige dingen zou leren.
 
 Het heeft geholpen om veel naar voorbeelden te kijken en deze regel voor regel uit te pluizen. Wat gebeurd er nu precies? En wat is het verschil met mijn niet werkende code en de wel werkende code van het voorbeeld?
