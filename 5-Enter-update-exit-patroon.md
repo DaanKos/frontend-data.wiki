@@ -16,24 +16,48 @@ We geven deze **DATA** mee:
 3. Citroen 
 
 ### Enter
-* In de enter fase krijgen we de **DATA**, dit zijn 3 objecten.
+* In de enter fase krijgen we de **DATA**, dit zijn 3 waardes.
 * Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen.
 * Omdat er nog geen **DOM** elementen zijn, maken we die aan.
 
 **DOM:**
 ```
-**<p>Appel</p>**
-**<p>Peer</p>**
-**<p>Citroen</p>**
+*<p></p>*
+*<p></p>*
+*<p></p>*
 
-Tussen **sterretjes** = dit is nieuw in de DOM
+Tussen *sterretjes* -> dit is nieuw in de DOM
 ```
 
 ### Update
-* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
+* Er bestaan nu 3 **DOM** elementen, maar de **DATA** is nog niet terug te zien.
+* We vullen de textContent van de ```<p>``` tags met de waardes die we van de **DATA** hebben gehad
+
+**DOM:**
+```
+<p>*Appel*</p>
+<p>*Peer*</p>
+<p>*Citroen*</p>
+
+Tussen *sterretjes* -> dit is nieuw in de DOM
+```
 
 ### Exit
-* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
+* Het aantal elementen in de **DOM** komt overeen met het aantal elementen in de **DATA**, dus er hoeft niets te worden verwijderd
+
+**DOM:**
+```
+<p>Appel</p>
+<p>Peer</p>
+<p>Citroen</p>
+```
+
+RESULTAAT DOM:
+```
+<p>Appel</p>
+<p>Peer</p>
+<p>Citroen</p>
+```
 
 _1ste keer aanroepen - voltooid!_
 
@@ -44,23 +68,47 @@ We geven deze **DATA** mee:
 2. Druif 
 
 ### Enter
-* In de enter fase krijgen we de **DATA**, dit zijn 3 objecten.
-* Omdat dit de eerste keer is dat we de functie aanroepen, zijn er nog geen **DOM** elementen.
-* Omdat er nog geen **DOM** elementen zijn, maken we die aan.
+* In de enter fase krijgen we de **DATA**, dit zijn 2 waardes.
+* Er zijn al meer **DOM** elementen dan **DATA** elementen, dus we hoeven geen nieuwe **DOM** elementen aan te maken
 
 **DOM:**
 ```
-**<p>Appel</p>**
-**<p>Peer</p>**
-**<p>Citroen</p>**
-
-Tussen **sterretjes** = dit is nieuw in de DOM
+<p>Appel</p>
+<p>Peer</p>
+<p>Citroen</p>
 ```
 
 ### Update
-* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te updaten
+* Er bestaan nu 3 **DOM** elementen, maar de waardes die er in staan, komen niet overeen met de waardes van de **DATA**.
+* We hebben 2 waardes in onze **DATA**, dus we passen de eerste 2 **DOM** elementen aan.
+* We vullen de textContent van de ```<p>``` tags met de waardes die we van de **DATA** hebben gehad
+
+**DOM:**
+```
+<p>*Meloen*</p>
+<p>*Druif*</p>
+<p>Citroen</p>
+
+Tussen *sterretjes* -> dit is nieuw in de DOM
+```
 
 ### Exit
-* Er bestonden nog geen **DOM** elementen, dus er valt ook niets te verwijderen
+* Er zijn meer **DOM** elementen dan het aantal waardes in onze **DATA**
+* De overbodige **DOM** elementen worden verwijderd
 
-_1ste keer aanroepen - voltooid!_
+**DOM:**
+```
+<p>Meloen</p>
+<p>Druif</p>
+--<p>Citroen</p>--
+
+Tussen --minnetjes-- -> dit wordt uit de dom verwijderd
+```
+
+RESULTAAT DOM:
+```
+<p>Meloen</p>
+<p>Druif</p>
+```
+
+_2ste keer aanroepen - voltooid!_
