@@ -4,7 +4,7 @@ Een belangrijk onderdeel van frontend data en interactieve D3 toepassingen in he
 Het geeft je de mogelijkheid om dezelfde functie (die een visualisatie creërt) meerdere keren aan te roepen, zonder dat dit problemen oplevert.
 Dit patroon, bestaat uit 3 fases waarbij een duidelijk onderscheid is tussen **DOM** elementen en **DATA** elementen.
 
-De **DOM** elementen, zijn elementen in je HTML, zoals bijv. een <div>, <p> of <h1>. Maar het kunnen ook elementen binnen een svg zijn, aangezien deze ook deel uit maken van de DOM. Dus ook <circle>, <path>, <rect> etc. zijn allemaal DOM elementen.
+De **DOM** elementen, zijn elementen in je HTML, zoals bijv. een ```<div>```, ```<p>``` of ```<h1>```. Maar het kunnen ook elementen binnen een svg zijn, aangezien deze ook deel uit maken van de DOM. Dus ook ```<circle>```, ```<path>```, ```<rect>``` etc. zijn allemaal DOM elementen.
 
 De **DATA** elementen, zijn elementen in de vorm van data. In d3 is dit vaak in de vorm van een JavaScript array van JavaScript objecten. Op basis van deze DATA elementen wil je een visualisatie maken.
 
