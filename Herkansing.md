@@ -17,6 +17,7 @@ De grootste wijzigingen kwamen neer op:
 * Het toevoegen van interactie
 * Het werken met een enter update exit pattern
 * Het bijhouden van de readme + wiki
+
 Ik had voor de tech-track begon niet gedacht dat ik in een redelijk korte tijd **zo veel** nieuwe, nuttige dingen zou leren.
 
 Het heeft geholpen om veel naar voorbeelden te kijken en deze regel voor regel uit te pluizen. Wat gebeurd er nu precies? En wat is het verschil met mijn niet werkende code en de wel werkende code van het voorbeeld?
